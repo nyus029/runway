@@ -1,0 +1,19 @@
+# Local Python/runtime artifacts
+twelite-aria/.venv/
+twelite-aria/__pycache__/
+twelite-aria/**/*.py[cod]
+
+# Local sensor data and database files
+twelite-aria/data/
+twelite-aria/*.duckdb
+twelite-aria/*.duckdb.wal
+twelite-aria/*.jsonl
+
+# dbt generated artifacts
+twelite-aria/target/
+twelite-aria/dbt_packages/
+twelite-aria/logs/
+
+# Local setup notes containing hostnames, IPs, device serials, or channel names
+twelite-aria/README.md
+twelite-aria/session-summary-*.md

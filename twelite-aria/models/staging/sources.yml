@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_aria_readings_1m
+        description: One-minute TWELITE ARIA readings written by receive_aria.py.
+        columns:
+          - name: bucket_start_utc
+            tests:
+              - not_null
+          - name: sensor_id
+            tests:
+              - not_null
+          - name: sample_count
+            tests:
+              - not_null

@@ -1,0 +1,7 @@
+twelite_aria:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/aria.duckdb
+      threads: 1

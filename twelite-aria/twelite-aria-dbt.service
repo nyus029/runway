@@ -1,0 +1,7 @@
+[Unit]
+Description=Run dbt transformations for TWELITE ARIA
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/twelite-aria
+ExecStart=%h/twelite-aria/.venv/bin/dbt run --profiles-dir .

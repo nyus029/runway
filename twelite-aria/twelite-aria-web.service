@@ -1,0 +1,13 @@
+[Unit]
+Description=TWELITE ARIA web API
+After=default.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/twelite-aria
+ExecStart=%h/twelite-aria/.venv/bin/python %h/twelite-aria/web_aria.py --host 127.0.0.1 --port 8080 --db %h/twelite-aria/data/aria.duckdb
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

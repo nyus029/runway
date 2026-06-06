@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: mart_sensor_readings
+    description: Long-format sensor metrics for ARIA and future sensors.
+    columns:
+      - name: observed_at_utc
+        tests:
+          - not_null
+      - name: sensor_id
+        tests:
+          - not_null
+      - name: sensor_type
+        tests:
+          - not_null
+      - name: metric_name
+        tests:
+          - not_null
+      - name: metric_value
+        tests:
+          - not_null

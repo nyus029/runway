@@ -1,0 +1,15 @@
+name: twelite_aria
+version: "1.0.0"
+config-version: 2
+
+profile: twelite_aria
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  twelite_aria:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

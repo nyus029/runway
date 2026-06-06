@@ -1,0 +1,13 @@
+[Unit]
+Description=TWELITE ARIA receiver
+After=default.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/twelite-aria
+ExecStart=%h/twelite-aria/.venv/bin/python %h/twelite-aria/receive_aria.py --json-only --no-log --duckdb %h/twelite-aria/data/aria.duckdb --bucket-seconds 60 --print-flushed-only
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
